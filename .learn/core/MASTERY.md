@@ -1,0 +1,2 @@
+# Mastery
+Default gate: quiz >=80/100, exercise >=80/100, all mandatory criteria met, no blocking correctness or security findings. Require independent explanation of core concepts. Assisted answers require a fresh independent check. Statuses: NOT_STARTED, LEARNING, PRACTICING, REVIEW_REQUIRED, MASTERED, BLOCKED. Diagnostic bypass requires evidence and learner approval. Review weak topics after 1, 7 and 30 days when workspace is opened; no background scheduling.
