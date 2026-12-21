@@ -1,4 +1,4 @@
-# Roadmap 1.0.0
+# Roadmap 1.1.0
 Modules are sequential by default. Stable lesson IDs must not be reused.
 - [Web foundations](00-foundations.md) — M00
 - [HTML](01-html.md) — M01
@@ -11,3 +11,5 @@ Modules are sequential by default. Stable lesson IDs must not be reused.
 - [Database](08-database.md) — M08
 - [Full stack](09-fullstack.md) — M09
 - [Production](10-production.md) — M10
+
+Project mapping: [TaskFlow](../projects/taskflow/PROJECT.md), [Milestones](../projects/taskflow/MILESTONES.md).

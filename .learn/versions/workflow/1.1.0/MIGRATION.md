@@ -1,0 +1,2 @@
+# Migration
+UPDATE proposes workflow, roadmap and schema changes independently. Record old/new versions, affected stable lesson IDs, mapping, compatibility, backup and rollback. Require approval before applying. Snapshot changed policies/roadmap in versions; preserve answers and history. Never mark new objectives mastered automatically. Audit references and progress after migration; record result in versions/migrations and CHANGELOG.

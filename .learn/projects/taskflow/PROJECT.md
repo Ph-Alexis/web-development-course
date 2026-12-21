@@ -1,0 +1,2 @@
+# P01 — TaskFlow
+Ứng dụng quản lý task cá nhân/nhóm. Persona: người dùng tạo task, lọc, đổi trạng thái; về sau thành viên nhóm cộng tác. Scope: task CRUD, search/filter, board, user/project membership, realtime và production. Không thanh toán, không dữ liệu thật. Stack mặc định HTML/CSS/JS → TS/React/Vite → Node/Express → PostgreSQL → Docker. Có thể đổi stack sau khi đánh giá tác động roadmap. Người học tự tạo repo bên ngoài .learn. Mỗi milestone lưu checkpoint, demo, known issues và review. Không scaffold toàn bộ ngay từ đầu.

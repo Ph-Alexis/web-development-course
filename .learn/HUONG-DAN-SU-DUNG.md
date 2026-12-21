@@ -155,3 +155,8 @@ Mặc định quiz và bài thực hành đều đạt ít nhất 80/100; đáp 
 ## 11. Giới hạn
 
 Đây là workflow dựa trên Markdown, không phải extension hay chương trình tự động thực thi. Agent cần hỗ trợ đọc/ghi file và tuân thủ quy tắc. Kiểm soát ghi đồng thời chỉ mang tính quy ước, không có atomic locking. Kết quả review phụ thuộc quyền truy cập và bằng chứng kiểm thử; không coi static review là test đã chạy. Nội dung khóa học được tạo dần, chưa phải giáo trình hoàn chỉnh. Chưa live-test trên mọi Agent VSCode.
+
+## V1.1 — Học qua dự án TaskFlow
+Tạo repo TaskFlow riêng, mở thư mục cha chứa .learn và repo trong VSCode hoặc multi-root. Gửi `Read .learn/AGENTS.md. INIT`. Sau diagnostic, `PROJECT "D:/Projects/Learning/taskflow"`, `START`. Agent tạo lesson, giải thích một micro-step; bạn tự code rồi báo kết quả và `STEP`. Khi xong `CHECK "D:/Projects/Learning/taskflow"`; đọc REVIEW, tự sửa, `RECHECK`. `QUIZ`, điền ANSWERS.md, `GRADE`, trả lời teach-back, `NEXT`. Nếu hết thời gian dùng `END`; chat mới dùng `Read .learn/AGENTS.md. CONTINUE`.
+Không cần tạo project mới mỗi bài; dùng milestone và checkpoint Git. `DEMO` khi kết thúc module. `SLOW`, `DEEP`, `EXAMPLE` điều chỉnh cách giảng. `RETRY` tạo lần đánh giá mới sau xác nhận. Xem [chuẩn giảng](core/TEACHING.md), [đặt tên](core/NAMING.md), [luồng](core/WORKFLOW.md), [state](core/STATE.md), [project](projects/taskflow/PROJECT.md).
+Nếu đang dùng bản cũ, không giải nén đè dữ liệu: xem [migration](versions/migrations/1.0.0-to-1.1.0.md). Không chạy test khi chưa duyệt. Nếu agent không đọc được đường dẫn, mở thêm folder trong VSCode. Không chạy nhiều agent ghi cùng lúc.
